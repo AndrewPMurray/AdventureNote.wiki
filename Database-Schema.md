@@ -13,7 +13,7 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| name        | varchar(100) | not null, unique      |
+| name        | varchar      | not null, unique      |
 | content     | text         |                       |
 | userId      | integer      | not null, foreign key |
 | notebookId  | integer      | foreign key           |
@@ -33,7 +33,7 @@
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| name        | varchar(50)| not null              |
+| name        | varchar    | not null              |
 | userId      | integer    | not null, foreign key |
 
 
