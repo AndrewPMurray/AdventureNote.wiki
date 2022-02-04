@@ -14,7 +14,7 @@
 
 ## 3. Adding Notebooks
 * Logged in users can add notebooks to organize their notes
-* Logged in users can remove their notebooks (Bonus: Option to delete notes in notebook as well?)
+* Logged in users can remove their notebooks
 
 ## 4. Creating and adding tags
 * Logged in users can create tags
