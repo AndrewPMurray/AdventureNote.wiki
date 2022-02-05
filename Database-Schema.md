@@ -15,7 +15,7 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| name        | varchar      | not null, unique      |
+| name        | varchar      | not null              |
 | content     | text         |                       |
 | userId      | integer      | not null, foreign key |
 | notebookId  | integer      | foreign key           |
