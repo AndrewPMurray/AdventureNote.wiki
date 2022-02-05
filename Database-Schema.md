@@ -5,7 +5,7 @@
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null, unique      |
 | email           | varchar   | not null, unique      |
-| hashedPassword  | string    | not null              |
+| hashedPassword  | varchar   | not null              |
 | createdAt       | timestamp | not null              |
 | updatedAt       | timestamp | not null              |
 
