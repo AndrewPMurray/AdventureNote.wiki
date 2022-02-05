@@ -20,10 +20,3 @@
 * Logged in users can create tags
 * Logged in users can add tags to their notes which they can use to filter their notes
 * Logged in users can edit and delete their own tags
-
-## 7. Production README
-* Explanation of what the app does
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
