@@ -54,4 +54,3 @@
 | tagId       | integer   | not null, foreign key |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
-
